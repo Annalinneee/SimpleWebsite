@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>My Website</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#community">Community</a>
+    <a href="#" onclick="openLogin()">Login</a>
+    <a href="#" onclick="openRegister()">Register</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Welcome to Our Simple Website</h1>
+  <p>Your trusted online platform</p>
+</div>
+
+<section id="about">
+  <div class="card">
+    <h2>About Us</h2>
+    <p>This website is created to provide information, services, and a friendly community to users. Simple, clean, and easy to use.</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="card">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Fast online support</li>
+      <li>Easy access to features</li>
+      <li>User-friendly tools</li>
+      <li>Community interaction</li>
+    </ul>
+  </div>
+</section>
+
+<section id="community">
+  <div class="card">
+    <h2>Community</h2>
+    <p>Join our growing community and connect with people who share the same interests.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Simple Website | All Rights Reserved</p>
+</footer>
+
+<!-- Login Modal -->
+<div class="modal-bg" id="loginModal">
+  <div class="modal">
+    <h3>Login</h3>
+    <input type="text" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+    <button onclick="closeModal()" style="background:#777; margin-top:10px;">Close</button>
+  </div>
+</div>
+
+<!-- Register Modal -->
+<div class="modal-bg" id="registerModal">
+  <div class="modal">
+    <h3>Register</h3>
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Register</button>
+    <button onclick="closeModal()" style="background:#777; margin-top:10px;">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
